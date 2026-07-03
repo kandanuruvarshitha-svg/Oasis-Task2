@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varshitha Kandanuru | Frontend Developer</title>
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="glow-spot"></div>
+  <div class="glow-spot-2"></div>
+
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">Varshitha<span>.</span></a>
+      
+      <div class="menu-toggle" id="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#services" class="nav-link">Skills</a></li>
+          <li><a href="#works" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        
+        <!-- Hero Left: Name & Socials -->
+        <div class="hero-left reveal reveal-left delay-1">
+          <h1 class="hero-name">Varshitha<br>Kandanuru.</h1>
+          <div class="hero-socials">
+            <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/varshitha-kandanuru-0155aa373" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:kandanuruvarshitha@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+        
+        <!-- Hero Center: Image -->
+        <div class="hero-center reveal reveal-up delay-2">
+          <div class="hero-img-wrapper">
+            <img src="assets/hero_varshitha.png" alt="Varshitha Kandanuru Portrait">
+          </div>
+        </div>
+        
+        <!-- Hero Right: Introduction -->
+        <div class="hero-right reveal reveal-right delay-3">
+          <span class="section-label">-- Introduction</span>
+          <h2 class="hero-tagline">B.Tech Student • Frontend Developer • React.js Enthusiast</h2>
+          <p class="hero-desc">Motivated and detail-oriented first-year student specializing in frontend development with a strong foundation in modern web technologies like React.js and Tailwind CSS.</p>
+          <a href="#works" class="arrow-link">View Projects <span>&rarr;</span></a>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Services & Metrics Section -->
+    <section class="services" id="services">
+      <div class="container">
+        
+        <div class="services-top">
+          <!-- Services Left: Contact -->
+          <div class="services-contact reveal reveal-left">
+            <div>
+              <span class="section-label">-- Skills</span>
+              <h2 class="services-title">Technical Skills<br>& Proficiencies.</h2>
+            </div>
+            <div>
+              <p>Passionate about building responsive, user-centric applications and continually growing towards full-stack development.</p>
+              <a href="mailto:kandanuruvarshitha@gmail.com" class="arrow-link">Get in touch <span>&rarr;</span></a>
+            </div>
+          </div>
+          
+          <!-- Services Right: Quote & Counters -->
+          <div class="services-quote-block reveal reveal-right delay-1">
+            <blockquote class="services-quote">
+              "Continuously learning through hands-on hackathons and industry-aligned frontend development projects."
+            </blockquote>
+            
+            <div class="counters-grid">
+              <div class="counter-item">
+                <div class="counter-num"><span class="count-up" data-target="3">0</span></div>
+                <div class="counter-label">Major<br>Projects</div>
+              </div>
+              <div class="counter-item">
+                <div class="counter-num"><span class="count-up" data-target="2">0</span>+</div>
+                <div class="counter-label">Hackathons &<br>Workshops</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Feature Cards Grid -->
+        <div class="cards-grid">
+          
+          <!-- Card 1 -->
+          <div class="feature-card highlighted reveal reveal-up delay-1">
+            <div class="card-top">
+              <i class="fa-brands fa-react card-icon"></i>
+              <span class="card-num">01</span>
+            </div>
+            <div>
+              <h3 class="card-title">Frontend Dev</h3>
+              <p class="card-desc">React.js, Tailwind CSS, HTML5, CSS3, JavaScript (ES6+)</p>
+            </div>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="feature-card reveal reveal-up delay-2">
+            <div class="card-top">
+              <i class="fa-solid fa-database card-icon"></i>
+              <span class="card-num">02</span>
+            </div>
+            <div>
+              <h3 class="card-title">Backend & DB</h3>
+              <p class="card-desc">Python & SQL Foundation</p>
+            </div>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="feature-card reveal reveal-up delay-3">
+            <div class="card-top">
+              <i class="fa-solid fa-code-branch card-icon"></i>
+              <span class="card-num">03</span>
+            </div>
+            <div>
+              <h3 class="card-title">Tools & Deployment</h3>
+              <p class="card-desc">GitHub, VS Code, Render, Aurora</p>
+            </div>
+          </div>
+          
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="works">
+      
+      <!-- Logo Marquee -->
+      <div class="marquee-container reveal reveal-left">
+        <div class="marquee-content">
+          <div class="marquee-logo"><i class="fab fa-ibm"></i> IBM</div>
+          <div class="marquee-logo"><i class="fab fa-medium"></i> Medium</div>
+          <div class="marquee-logo"><i class="fab fa-tumblr"></i> Tumblr</div>
+          <div class="marquee-logo"><i class="fab fa-spotify"></i> Spotify</div>
+          <div class="marquee-logo"><i class="fab fa-slack"></i> Slack</div>
+          <div class="marquee-logo"><i class="fab fa-aws"></i> AWS</div>
+          <!-- Duplicate for seamless loop -->
+          <div class="marquee-logo"><i class="fab fa-ibm"></i> IBM</div>
+          <div class="marquee-logo"><i class="fab fa-medium"></i> Medium</div>
+          <div class="marquee-logo"><i class="fab fa-tumblr"></i> Tumblr</div>
+          <div class="marquee-logo"><i class="fab fa-spotify"></i> Spotify</div>
+          <div class="marquee-logo"><i class="fab fa-slack"></i> Slack</div>
+          <div class="marquee-logo"><i class="fab fa-aws"></i> AWS</div>
+        </div>
+      </div>
+      
+      <div class="container">
+        
+        <!-- Portfolio Header -->
+        <div class="portfolio-header-grid reveal reveal-left">
+          <div>
+            <span class="section-label">-- Portfolio</span>
+            <h2 class="portfolio-title">All Creative Works,<br>Selected projects.</h2>
+          </div>
+          <div class="portfolio-btn-wrap">
+            <a href="#" class="btn-primary">Explore more <i class="fa-solid fa-plus"></i></a>
+          </div>
+        </div>
+        
+        <!-- Asymmetrical Portfolio Grid -->
+        <div class="portfolio-grid">
+          
+          <!-- Project 1 (Large) -->
+          <div class="project-card large reveal reveal-left delay-1">
+            <div class="project-img-wrapper">
+              <img src="assets/project_cartoon.png" alt="CartoonWorld Project">
+            </div>
+            <div class="project-details">
+              <div class="project-info">
+                <span class="project-cat">Frontend Interface</span>
+                <h3 class="project-name">CartoonWorld UI</h3>
+              </div>
+              <div class="project-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+          </div>
+          
+          <!-- Project 2 (Small) -->
+          <div class="project-card small reveal reveal-right delay-2">
+            <div class="project-img-wrapper">
+              <img src="assets/project_canteen.png" alt="Digital Smart Canteen Project">
+            </div>
+            <div class="project-details">
+              <div class="project-info">
+                <span class="project-cat">React.js App</span>
+                <h3 class="project-name">Digital Smart Canteen</h3>
+              </div>
+              <div class="project-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+          </div>
+          
+          <!-- Project 3 -->
+          <div class="project-card large reveal reveal-up delay-1">
+            <div class="project-img-wrapper">
+              <img src="assets/project_tracker.png" alt="Student Application Tracker">
+            </div>
+            <div class="project-details">
+              <div class="project-info">
+                <span class="project-cat">Full-Stack Web App</span>
+                <h3 class="project-name">Student Application Tracker</h3>
+              </div>
+              <div class="project-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </div>
+          </div>
+          
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section class="blog-testimonials" id="certifications">
+      <div class="container">
+        
+        <!-- Certifications Top Row -->
+        <div class="blog-top-row">
+          <div class="reveal reveal-left">
+            <span class="section-label">-- Certifications</span>
+            <h2 class="blog-title">Achievements &<br>Hackathons.</h2>
+          </div>
+          
+          <div class="blog-list reveal reveal-right delay-1">
+            
+            <a href="#" class="blog-item">
+              <div class="blog-meta">
+                <span class="blog-date">Nov 2025 - Workshop</span>
+                <h3 class="blog-item-title">Base44 App Building Workshop</h3>
+              </div>
+              <div class="blog-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+            
+            <a href="#" class="blog-item">
+              <div class="blog-meta">
+                <span class="blog-date">May 2026 - Hackathon</span>
+                <h3 class="blog-item-title">Build Beyond Limits Participant</h3>
+              </div>
+              <div class="blog-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+            
+            <a href="#" class="blog-item">
+              <div class="blog-meta">
+                <span class="blog-date">2023-Present - Education</span>
+                <h3 class="blog-item-title">B.Tech at Aurora X NIAT</h3>
+              </div>
+              <div class="blog-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+            </a>
+            
+          </div>
+        </div>
+        
+        <!-- Extracurricular -->
+        <div class="testimonial-container reveal reveal-up" style="grid-template-columns: 1fr;">
+          <div class="testimonial-content">
+            <div class="quote-icon"><i class="fa-solid fa-users"></i></div>
+            <blockquote class="testimonial-text">
+              "An active participant in tech hackathons and developer community events across Hyderabad. Deeply engaged with the React Hyderabad community, staying current with modern frontend development trends."
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-name">Extracurricular & Community</span>
+              <span class="author-role">Community Engagement</span>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section class="contact" id="contact">
+      <div class="container">
+        
+        <div class="contact-grid">
+          <!-- Contact Left -->
+          <div class="contact-left reveal reveal-left">
+            <h2 class="contact-title">Got a project?<br>Let's talk.</h2>
+            <p class="contact-desc">If you have a project you would like to discuss or just want to say hi, my inbox is open for all.</p>
+            <a href="mailto:kandanuruvarshitha@gmail.com" class="contact-email-large" style="font-size: 24px;">kandanuruvarshitha@gmail.com &rarr;</a>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="contact-right reveal reveal-right delay-1">
+            <h3 class="form-title">Estimate your project? Let me know here.</h3>
+            
+            <div id="form-alert" class="form-alert"></div>
+            
+            <form id="contactForm" class="contact-form">
+              <div class="form-group">
+                <label for="name" class="form-label">What's your name?</label>
+                <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Your fancy email</label>
+                <input type="email" id="email" class="form-input" placeholder="john@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Tell me about your project</label>
+                <textarea id="message" class="form-input" placeholder="I have an idea about..." required></textarea>
+              </div>
+              <button type="submit" class="btn-primary form-btn">Submit Now <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content reveal reveal-up">
+      <!-- Arc/Smile Logo -->
+      <div class="footer-logo">
+        <i class="fa-regular fa-face-smile"></i>
+      </div>
+      <p class="footer-text">Thanks for scrolling, that's all folks.</p>
+      
+      <div class="hero-socials footer-socials">
+        <a href="#" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
